@@ -96,10 +96,10 @@
     "overrides": {
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
-            "glob": "15.0.5",
+            "glob": "15.0.9",
             "minimatch": "11.0.13"
         },
-        "glob": "15.0.5",
+        "glob": "15.0.9",
         "nodemon": {
             "minimatch": "11.0.13"
         }
