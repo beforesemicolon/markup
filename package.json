@@ -60,6 +60,7 @@
         "@beforesemicolon/site-builder": "^1.12.0",
         "@eslint/js": "^10.0.0",
         "@gjsify/esbuild-plugin-transform-ext": "0.3.13",
+        "@jest/environment-jsdom-abstract": "^30.5.2",
         "@playwright/test": "1.66.1",
         "@types/jest": "^30.0.0",
         "@types/jsdom": "^30.0.0",
@@ -80,7 +81,6 @@
         "install": "^0.13.0",
         "isomorphic-dompurify": "^4.0.0",
         "jest": "^30.0.0",
-        "jest-environment-jsdom": "^30.3.0",
         "jest-util": "^30.5.1",
         "jsdom": "^31.0.0",
         "marked": "^18.0.0",
@@ -97,11 +97,11 @@
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
             "glob": "15.0.10",
-            "minimatch": "11.0.13"
+            "minimatch": "11.0.31"
         },
         "glob": "15.0.10",
         "nodemon": {
-            "minimatch": "11.0.13"
+            "minimatch": "11.0.31"
         }
     }
 }
