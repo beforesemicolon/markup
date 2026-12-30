@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.22.1
+
+- Refresh development and build dependencies, including security maintenance for
+  minimatch, glob, cross-spawn, and DOM tooling.
+- Update documentation build, formatting, linting, and browser testing tooling.
+- No public API or runtime behavior changes.
+
 ## 1.22.0
 
 - Add a version-pinned AI reference in the npm package. Generate API facts from
