@@ -3,7 +3,8 @@
 ## 1.22.1
 
 - Refresh development and build dependencies, including security maintenance for
-  minimatch, glob, cross-spawn, and DOM tooling.
+  minimatch, glob, cross-spawn, semver, and DOM tooling. Remove vulnerable
+  legacy JSDOM dependencies from the Jest test environment.
 - Update documentation build, formatting, linting, and browser testing tooling.
 - No public API or runtime behavior changes.
 
