@@ -97,11 +97,11 @@
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
             "glob": "15.0.20",
-            "minimatch": "11.0.31"
+            "minimatch": "11.0.33"
         },
         "glob": "15.0.20",
         "nodemon": {
-            "minimatch": "11.0.31"
+            "minimatch": "11.0.33"
         }
     }
 }
